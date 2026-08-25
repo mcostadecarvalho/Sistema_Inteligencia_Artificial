@@ -1,0 +1,11 @@
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+joblib>=1.3
+h5py>=3.9
+matplotlib>=3.7
+pandas>=2.0
+# Optional – install only what you need:
+# pyserial>=3.5          # serial hardware (ADS1299, custom Arduino)
+# brainflow>=5.11        # OpenBCI / BrainFlow boards
+# sounddevice>=0.4.6     # audio feedback
